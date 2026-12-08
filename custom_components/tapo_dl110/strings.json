@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to TP-Link Tapo",
+        "description": "Enter your TP-Link / Tapo account email and password to find your DL110 locks.",
+        "data": {
+          "username": "TP-Link email",
+          "password": "Password"
+        }
+      },
+      "select_lock": {
+        "title": "Select Tapo DL110 lock",
+        "description": "Choose the lock to add and enter its local IP address.",
+        "data": {
+          "device_id": "Lock",
+          "host": "Local IP address",
+          "scan_interval": "Poll interval (seconds)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate TP-Link Tapo",
+        "description": "Update your TP-Link / Tapo account login.",
+        "data": {
+          "username": "TP-Link email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the lock. Make sure the IP address is right and the lock is on your Wi-Fi network.",
+      "invalid_auth": "TP-Link login failed. Check your email and password.",
+      "no_locks_found": "No Tapo DL-series locks were found on this TP-Link account.",
+      "unknown": "Unexpected error while setting up the lock."
+    },
+    "abort": {
+      "already_configured": "This lock is already set up in Home Assistant.",
+      "reauth_successful": "TP-Link login updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tapo DL110 options",
+        "description": "Change the lock's local IP address or how often Home Assistant polls its status.",
+        "data": {
+          "host": "Local IP address",
+          "scan_interval": "Poll interval (seconds)"
+        }
+      }
+    }
+  }
+}

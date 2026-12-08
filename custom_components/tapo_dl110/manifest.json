@@ -1,0 +1,11 @@
+{
+  "domain": "tapo_dl110",
+  "name": "Tapo DL110 Lock",
+  "codeowners": ["@bommerts"],
+  "config_flow": true,
+  "documentation": "https://github.com/bommerts/ha-tapo-dl110",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/bommerts/ha-tapo-dl110/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
